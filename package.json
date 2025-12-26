@@ -1,9 +1,12 @@
 {
-  "name": "flightradar24-mcp-server",
+  "name": "@iflow-mcp/flightradar24-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol server for FlightRadar24 API",
   "main": "build/index.js",
   "type": "module",
+  "bin": {
+    "flightradar24-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
